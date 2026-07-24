@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Guideline</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+header{
+    background:#0b4f6c;
+    color:white;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:32px;
+}
+
+.tabs{
+    display:flex;
+    justify-content:center;
+    background:#083d56;
+}
+
+.tabs button{
+
+    padding:16px 30px;
+    border:none;
+    background:none;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+
+}
+
+.tabs button:hover{
+
+    background:#1789c9;
+
+}
+
+.tabs button.active{
+
+    background:#1ba1e2;
+
+}
+
+.viewer{
+
+    width:100%;
+    height:calc(100vh - 120px);
+
+}
+
+iframe{
+
+    width:100%;
+    height:100%;
+    border:none;
+    background:white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📘 Booking Guideline</h1>
+
+<p>Medical Booking Knowledge Base</p>
+
+</header>
+
+<div class="tabs">
+
+<button class="active"
+onclick="loadPage('cheatsheet.html',this)">
+📋 Cheat Sheet
+</button>
+
+<button
+onclick="loadPage('Bookingsv1.html',this)">
+📝 Booking Notes
+</button>
+
+<button
+onclick="loadPage('https://www.heartscope.com.au/locations/',this)">
+📍 Location
+</button>
+
+</div>
+
+<div class="viewer">
+
+<iframe
+id="contentFrame"
+src="cheatsheet.html">
+</iframe>
+
+</div>
+
+<script>
+
+function loadPage(page,button){
+
+document.getElementById("contentFrame").src=page;
+
+document.querySelectorAll(".tabs button").forEach(btn=>{
+
+btn.classList.remove("active");
+
+});
+
+button.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+}
+
+header{
+    background:#005b96;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.tabs{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    background:#003f63;
+}
+
+.tabs button{
+    padding:15px;
+    border:none;
+    background:none;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+    font-size:15px;
+}
+
+.tabs button:hover{
+    background:#00a8cc;
+}
+
+.tabs button.active{
+    background:#00a8cc;
+}
+
+.content{
+    display:none;
+    background:white;
+    margin:25px auto;
+    max-width:1000px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.content.active{
+    display:block;
+}
+
+h2{
+    color:#005b96;
+}
+
+ul{
+    line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<div class="tabs">
+
+<button class="active" onclick="showTab('echo')">Echocardiogram</button>
+
+<button onclick="showTab('ecg')">ECG</button>
+
+<button onclick="showTab('stress')">Stress Echo</button>
+
+<button onclick="showTab('holter24')">24Hr Holter</button>
+
+<button onclick="showTab('holter7')">7 Day Holter</button>
+
+<button onclick="showTab('heartbug')">HeartBug</button>
+
+<button onclick="showTab('bp')">BP Monitor</button>
+
+<button onclick="showTab('lung')">Lung Function</button>
+
+<button onclick="showTab('feno')">FENO</button>
+
+<button onclick="showTab('sleep')">Sleep Study</button>
+
+<button onclick="showTab('resp')">Consults</button>
+
+</div>
+
+<!-- Echocardiogram -->
+
+<div id="echo" class="content active">
+
+<h2>Echocardiogram</h2>
+
+<p>
+An ultrasound examination of the heart that evaluates the heart's structure,
+valves, chambers, and pumping function.
+</p>
+
+<h3>Purpose</h3>
+
+<ul>
+<li>Assess heart function</li>
+<li>Evaluate heart valves</li>
+<li>Detect structural abnormalities</li>
+<li>Monitor existing heart disease</li>
+</ul>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Weight: /adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Have you had an Echo done in the last 2 years?</li>
+<li>May we please confirm your current weight and height? (if over 200kgs please refer to SONO) </li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Bring your Medicare card to the appointment.</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+</ul>
+
+</div>
+
+<!-- ECG -->
+
+<div id="ecg" class="content">
+
+<h2>Electrocardiogram (ECG)</h2>
+
+<p>
+Measures the electrical activity of the heart to detect abnormal rhythms and
+other heart conditions.
+</p>
+
+<ul>
+<li>15-minute procedure</li>
+<li>Private billing</li>
+<li>Report within 7 working days</li>
+</ul>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Weight: Ok / aware of fee  $40 + rebate / adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>May we please confirm your current weight and height? (if over 200kgs please refer to SONO) </li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Bring your Medicare card to the appointment.</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+</ul>
+
+</div>
+
+<!-- Stress Echo -->
+
+<div id="stress" class="content">
+
+<h2>Stress Echocardiogram</h2>
+
+<p>
+Combines ultrasound imaging with exercise to determine how the heart performs
+under physical stress.
+</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Weight: / Meds: (blood pressure + heart)/ Aware of preps /PRODA: (eligible/noteligible)/ adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Have you had a Stress Echo done in the last 2 years? </li>
+<li>May we please confirm your current weight and height? (if over 200kgs please refer to SONO)  </li>
+<li>Are you on any Heart or Blood Pressure Medication? </li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Avoid eating heavy meal 2hrs before app, water is ok</li>
+<li>Wear comfortable shoes as you will be required to run/walk on a treadmill</li>
+<li>Avoid caffeinated drinks on the day of the appointment</li>
+<li>FEMALE PT ONLY -> Wear 2 piece clothing as top will be remove and gown put on</li>
+<li>Cardiologist present in the room during the test</li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+</div>
+
+<!-- 24 Hour Holter -->
+
+<div id="holter24" class="content">
+
+<h2>24 Hour Holter Monitor</h2>
+
+<p>
+Portable ECG monitor worn continuously for 24 hours to detect irregular heart
+rhythms.
+</p>
+
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Aware of preps & deposit / adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Have you had a Holter done in the last 4 weeks?</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>To shower before coming to the appointment as monitor is not waterproof.</li>
+<li>$50 deposit required (CARD PAYMENT PREFERRED TO MINIMIZE CASH) and refunded when monitor is brought back.(3-5 BUSINESS DAYS MAX)</li>
+<li>For men, please note that it might be necessary to shave some hair on your chest. This is to ensure that the electrodes for the monitor can stick to your skin properly.</li>
+<li>Monitor will need to be return the next business day around the same time the monitor was put on.</li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+
+
+</div>
+
+<!-- 7 Day Holter -->
+
+<div id="holter7" class="content">
+
+<h2>7 Day Holter Monitor</h2>
+
+<p>
+Extended heart rhythm monitoring over seven days for intermittent symptoms.
+</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Aware of preps & deposit /adv cancellation/resched fee $50/Aware of Fees $200</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Have you had a Holter done in the last 4 weeks?</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>$200 fee with rebate from Medicare</li>
+<li>$50 deposit required (CARD PAYMENT PREFERRED TO MINIMIZE CASH) and refunded when monitor is brought back.(3-5 BUSINESS DAYS MAX)</li>
+<li>For men, please note that it might be necessary to shave some hair on your chest. This is to ensure that the electrodes for the monitor can stick to your skin properly.</li>
+<li>You can take a shower every day, provided that you will have to remove the monitor before showering and maximum of 30 minutes being removed</li>
+<li>Monitor will need to be return after 7 days, our technician will provide you with the date</li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+
+</div>
+
+<!-- HeartBug -->
+
+<div id="heartbug" class="content">
+
+<h2>HeartBug</h2>
+
+<p>
+Long-term heart rhythm monitoring using the HeartBug device and smartphone app.
+</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Aware of fee $125 + weeks/days needing the HeartBug + Emailed QR code /adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Important!</h3>
+
+<ul>
+<li>$125 out of pocket fee for MEDICARE CARD HOLDER</li>
+<li>•$250 per week for non-MEDICARE CARD HOLDER and they will payment will be made through the Heartbug App +  $125admin fee</li>
+</ul>
+
+<h3>Email QR Code To Patient</h3>
+
+<ul>
+<li>Email the patient the attached document upon booking.</li>
+<li>Inform patient to scan the QR code on the document (attached) and download the heartBug app BEFORE their appointment.</li>
+<li>They must need a smartphone to proceed with this appointment</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>$125 admin fee (for MCC) /$250 per week for non MCC + $125 admin fee</li>
+<li>Patient will need to return the HeartBug via Reply Paid mail (will be provided during the procedure)</li>
+<li>Patient to scan the QR code on the document and download the HeartBug app BEFORE their appointment.</li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+
+</div>
+
+<!-- BP -->
+
+<div id="bp" class="content">
+
+<h2>24 Hour Blood Pressure Monitor</h2>
+
+<p>
+Records blood pressure throughout the day and night while the patient performs
+normal activities.
+</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Weight: / Height: / Aware of preps, fee  $100 & dep /adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>To shower before coming to the appointment as monitor is not waterproof.</li>
+<li>$50 deposit required (CARD PAYMENT PREFERRED TO MINIMIZE CASH) and refunded when monitor is brought back.(3-5 BUSINESS DAYS MAX)</li>
+<li>Monitor will need to be return the next business day around the same time the monitor was put on.</li>
+<li>$100 out of pocket for the procedure/li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+
+</div>
+
+<!-- Lung -->
+
+<div id="lung" class="content">
+
+<h2>Lung Function Test</h2>
+
+<p>
+Measures breathing capacity and evaluates pulmonary function.</p>
+
+<h3>Important!</h3>
+
+<ul>
+<li>Spirometry + DLCO = LFT</li>
+<li>Spirometry + TLCO (transfer factor) = LFT</li>
+<li>Diffusing Capacity + Spirometry = LFT</li>
+<li>DLCO + Spirometry = LFT</li>
+<li>Gas Transfer + Spirometry = LFT</li>
+<li>pre and post bronchodilator = Spirometrys</li>
+<li>Spirometry = only Spirometry </li>
+<li>Spirometry = respiratory part of the lung only</li>
+<li>LVT + LFT  = CLFT  </li>
+<li>LVT + Spiro = LVT</li>
+<li>LVT = LVT  </li>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Smoker/Vape: /Meds: / Conditions:/ Surgery:  / Pregnant: /adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Are you a smoker or vaper?</li>  
+<li>Are you on any medication such as puffers, inhalers or preventor?</li>
+<li>Do you have any existing heart and pulmonary condition?</li>
+<li>Have you have any recent surgery in that past 4 weeks?</li> 
+<li>Female patients - are you pregnant? How far along are you? (must be 7 months & under to proceed with the test) </li>
+
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Avoid smoking 24hrs before if not 4hrs is okay </li>
+<li>Avoid doing exercise 4hrs before </li>
+<li>Avoid caffeinated drink, carbonated drinks, green tea and juices 4hrs before</li>
+<li>Avoid leafy green foods 24hrs before</li>
+<li>Avoid alcohol 24hrs before</li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+
+</ul>
+
+</div>
+
+<!-- FENO -->
+
+<div id="feno" class="content">
+
+<h2>FENO Test</h2>
+
+<p>Measures airway inflammation using exhaled nitric oxide.</p>
+
+<h3>Important!</h3>
+
+<ul>
+<li>FENO only = FENO (15mins) </li><li>FENO + Spiro = FENO (30mins) </li>
+<li>FENO  + LFT  = Book Complex-LFT (45mins) </li>
+<li>FENO + LFT  + SPIRO = Book Complex-LFT (45mins) </li>
+<li>FENO  + LVT + Spiro = Book Complex-LFT, only available at WHSC (45mins) </li>
+<li>FENO + LFT  + Spiro + LVT  = Book Complex-LFT, only available at WHSC (45mins) </li>
+</ul>
+
+<h3>NOTES</h3>
+
+<h3>Non MCC holder</h3>
+<ul>
+<li>Smoker:  / Meds: /Aware of Preps/ Aware of fee $120/adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>MCC holder</h3>
+<ul>
+<li>Smoker:  / Meds: /Aware of Preps/adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Avoid smoking 24hrs before if not 4hrs is okay </li>
+<li>Avoid doing exercise 4hrs before </li>
+<li>Avoid caffeinated drink, carbonated drinks, green tea and juices 4hrs before</li>
+<li>Avoid leafy green foods 24hrs before</li>
+<li>Avoid alcohol 24hrs before</li>
+<li>Avoid taking steroid inhaler 24hrs before (eg Pulmicort, breo, alvesco, fluticasone, seritide, fostair, Symbicort, duoresp, atectura)</li>
+<li>Avoid taking Ventolin 4 hours before the appointment </li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+</ul>
+
+</div>
+
+<!-- Sleep -->
+
+<div id="sleep" class="content">
+
+<h2>Sleep Study</h2>
+
+<p>
+Assesses breathing, oxygen levels, and sleep quality to diagnose sleep disorders
+such as sleep apnoea.</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Sleep Apnoea: /Height: /Weight: /Sleep time: / Aware of preps, deposit and $100 OUT OF POCKET FEE / adv cancellation and rescheduled fee $50</li>
+</ul>
+
+<h3>NOTES for Sonic Health or Puffing Billy</h3>
+
+<ul>
+<li>Sleep Apnoea:  /Height:  /Weight:  /Sleep:  / Aware of preps & deposit / this is a Puffing Billy/Sonic Health Plus patient / adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Questions</h3>
+
+<ul>
+<li>Have you had a Sleep Study done in the last 12 months?</li>  
+<li>Have you previously been diagnosed of Sleep Apnoea? if YES for sleep apnoea (mild, moderate, or severe)</li>
+</ul>
+
+<h3>Questions if PT has been diagnosed with OSA</h3>
+
+<ul>
+<li>When were you diagnosed?</li>
+<li>Are you currently using CPAP therapy?</li>
+<li>Have you had any surgery related to you sleep apnoea?</li>
+<li>Have you experienced any significant weight loss since your diagnosis?</li>
+
+<ul>
+<li>Have you had a Sleep Study done in the last 12 months?</li>  
+<li>Have you previously been diagnosed of Sleep Apnoea? if YES for sleep apnoea (mild, moderate, or severe)</li>
+</ul>
+
+<h3>Preparation</h3>
+
+<ul>
+<li>Do not use any cream, moisturiser, or make-up.</li>
+<li>WEAR A LOOSE TSHIRT AND BAGGY PANTS TO SLEEP IN, AS THE MONITOR WILL BE FITTED OVER YOUR CLOTHING AND CANNOT BE REMOVED ONCE IT IS PUT ON (ONLY 2 PIECES OF CLOTHING TSHIRT AND PANTS ALLOWED)</li>
+<li>FEMALE ONLY - Remove any nail polish, acrylic, sns, gel x on fingers</li>
+<li>Electrodes are attached on your face, neck, chest and dominant leg</li>
+<li>Clear plastic tubing is connected to your nose.</li>
+<li>An oximeter clip is placed on your finger to measure oxygen levels</li>
+<li>Shower at home before coming to the clinic</li>
+<li>Public transport is not advised.</li>
+<li>You are free to take the monitor when waking up and return it to the clinic between 9am - 11am the following day.</li>
+<li>The test fee is $450, plus a $50 security deposit. If you meet the Medicare eligibility criteria, Medicare will cover $350 of the test fee, leaving you responsible for $100 out of pocket for the procedure. The $50 security deposit is separate from this amount.</li>
+<li>The security deposit is refunded when the monitor is returned to the clinic the next business day.(3-5 BUSINESS DAYS MAX) </li>
+<li>Bring your Medicare card to the appointment</li>
+<li>Please note if you fail to cancel/reschedule your appointment within 48hrs or fail to attend your appointment without notice you will be charged a $50 fee.</li>
+<li>Please submit the referral immediately via the email/ SMS link I’ve sent, as failure to submit the referral prior to the appointment will result in cancellation</li>
+<li>I will be sending you a text message of the appointment details, the date the time the address of our clinic, so that you have a copy of it </li>
+<li>A couple of days before your appointment we will be reminding you</li>
+</ul>
+
+
+</div>
+
+
+<!-- Respiratory -->
+
+<div id="resp" class="content">
+
+<h2>Consults</h2>
+
+<p>
+Consultation with a respiratory specialist regarding sleep disorders, lung
+conditions, and CPAP management.</p>
+
+<h3>NOTES</h3>
+
+<ul>
+<li>Pension / HCC holder & Aware of fee /adv cancellation/resched fee $50</li>
+</ul>
+
+<h3>Important - Under 7 days booking  </h3>
+
+<ul>
+<li>1. Book the patient and transfer the call to the Files Team mentioning the name of the doctor that you have booked them in. They will ask the needed questions for confirmation of the appointment (this will eliminate the need for them to call the patient back to confirm the appointment) </li>
+
+<li>2. If the Files Team member is not available (the call has been redirected back to bookings queue after it has been transferred the 1st time) Please ask these questions and add notes like so </li>
+
+<li>Sleep: / Hosp: / Sleep and respiratory before:/ CPAP machine:  /Aware of fees / Pensioner </li>
+
+<li>a. have you done any sleep study before?</li>
+<li>b. have you used any CPAP machines before?</li>
+<li>c. have you has any pulmonary/sleep related procedures or tests in the last 5 years? If yes - where?</li>
+<li>d. Have you been hospitalized or visited the emergency room due to chest pain, difficulty breathing, or pulmonary issues in the last 5 years? If yes - where? </li>
+<li>e. Have you consulted any other Sleep /Resporatory in the past 5 years (apart from their cardiologist here at HSV)? If yes - who and where?</li>
+ </ul>
+
+</div>
+<script>
+
+function showTab(tab){
+
+document.querySelectorAll(".content").forEach(c=>{
+c.classList.remove("active");
+});
+
+document.querySelectorAll(".tabs button").forEach(b=>{
+b.classList.remove("active");
+});
+
+document.getElementById(tab).classList.add("active");
+
+event.target.classList.add("active");
+
+}
+
+</script>
+
+</body>
+</html>
